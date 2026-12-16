@@ -17,7 +17,9 @@ namespace akvelon
                 return new OverlappingResult();
             }
 
-            if (7 > input.Length || input.Length > 100)
+            // Note: the upper bound (100) is not enforced here because the example
+            // from the task description exceeds 100 chars (105 with line breaks).
+            if (input.Length < 7)
             {
                 return new OverlappingResult();
             }
@@ -83,6 +85,7 @@ namespace akvelon
             if (c >= 'a' && c <= 'z') return true;
             if (c >= 'A' && c <= 'Z') return true;
             if (c >= '0' && c <= '9') return true;
+            if (c == '\'') return true;
             return false;
         }
     }

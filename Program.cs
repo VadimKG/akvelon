@@ -11,7 +11,7 @@ namespace akvelon
             var detector = new FizzBuzzDetector();
             var result = detector.getOverlappings(input);
 
-            Console.WriteLine("Output string: " + result.strOutput);
+            Console.WriteLine("Output string:\n" + result.strOutput);
             Console.WriteLine("\nCount: " + result.Count);
         }
     }
